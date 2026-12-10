@@ -48,7 +48,7 @@ The optional Fish scripts depend on private machine-local helpers; they are excl
 
 ## Author and contact
 
-[Portfolio](https://enmanueldmejia.com/) · [GitHub](https://github.com/EnmanuelMejia) · [LinkedIn](https://www.linkedin.com/in/enmanuelmejia) · [mejiaenmanueld@gmail.com](mailto:mejiaenmanueld@gmail.com)
+[Portfolio](https://enmanueldmejia.com/) · [GitHub](https://github.com/EnmanuelMejia) · [LinkedIn](https://www.linkedin.com/in/enmanuelmejia) · [enmanuel@enmanueldmejia.com](mailto:enmanuel@enmanueldmejia.com) · [Interstitium Advisory](https://interstitiumadvisory.com) · [Interstitium Labs](https://interstitiumlabs.dev)
 
 ## License
 
